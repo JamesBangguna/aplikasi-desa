@@ -1,0 +1,6 @@
+{
+  "name": "SMART VILLAGE — Sistem Informasi Desa Terpadu",
+  "description": "Platform digital pemerintah desa terpadu untuk pelayanan administrasi mandiri, penguatan ekonomi lokal, pemantauan kesehatan masyarakat, dan pemantauan lingkungan desa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
